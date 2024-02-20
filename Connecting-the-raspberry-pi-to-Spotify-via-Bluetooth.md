@@ -8,3 +8,6 @@ remove <address> – Unpair a Bluetooth device.
 connect <address> – Connects to a Bluetooth device.
 disconnect <address> – Disconnects from a Bluetooth device.
 devices – List paired devices
+
+
+reference - https://raspberrytips.com/raspberry-pi-bluetooth-setup/
